@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zahirah Pijat — Khusus Pria | Pijat Capek &amp; Urat Mulai Rp 50.000 / 90 Menit</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              forest: '#1B3B2B',
+              forestDark: '#12281D',
+              slate: '#1E293B',
+              ivory: '#FAF9F6',
+              sage: '#EDF3EF',
+              wood: '#B45309',
+              amber: '#D97706',
+              amberLight: '#FEF3C7',
+            },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-brand-ivory text-brand-slate font-sans antialiased selection:bg-brand-forest selection:text-white">
+
+  <!-- ==================== 1. NAVBAR RESPONSIF ==================== -->
+  <header class="sticky top-0 z-40 w-full bg-brand-ivory/95 backdrop-blur-md border-b border-brand-forest/15 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3.5">
+        <!-- Logo & Badge Khusus Pria -->
+        <a href="#beranda" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-2xl bg-brand-forest text-white flex items-center justify-center shadow-md shadow-brand-forest/20 group-hover:scale-105 transition-transform">
+            <!-- Ikon Tangan / Pijat Minimalis -->
+            <svg class="w-5 h-5 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v0" />
+              <path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2" />
+              <path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8" />
+              <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="font-heading text-lg sm:text-xl font-extrabold text-brand-forest leading-none tracking-tight">Zahirah Pijat</span>
+              <span class="px-2 py-0.5 rounded-md bg-brand-wood text-white text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider">
+                Khusus Pria
+              </span>
+            </div>
+            <p class="text-[11px] text-slate-500 font-medium mt-0.5">Pijat Capek &amp; Urat Tradisional • Mulai Rp 50rb</p>
+          </div>
+        </a>
+
+        <!-- Navigasi Desktop -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+          <a href="#tentang" class="hover:text-brand-forest transition-colors">Tentang</a>
+          <a href="#paket" class="hover:text-brand-forest transition-colors">Paket &amp; Tarif</a>
+          <a href="#testimoni" class="hover:text-brand-forest transition-colors">Testimoni</a>
+          <a href="#faq" class="hover:text-brand-forest transition-colors">FAQ</a>
+        </nav>
+
+        <!-- Tombol CTA Desktop & Hamburger Mobile -->
+        <div class="flex items-center gap-3">
+          <a href="#pemesanan" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-forest hover:bg-brand-forestDark text-white text-sm font-bold shadow-md shadow-brand-forest/20 transition-all">
+            <span>Pesan Pijat</span>
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-xl text-brand-forest hover:bg-brand-sage focus:outline-none transition-colors">
+            <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dropdown Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-brand-forest/10 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#tentang" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-brand-sage font-semibold text-sm">Tentang Terapis</a>
+      <a href="#paket" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-brand-sage font-semibold text-sm">Paket &amp; Tarif</a>
+      <a href="#testimoni" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-brand-sage font-semibold text-sm">Testimoni Pelanggan</a>
+      <a href="#faq" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 hover:bg-brand-sage font-semibold text-sm">Pertanyaan Umum (FAQ)</a>
+      <div class="pt-2">
+        <a href="#pemesanan" class="mobile-link block w-full text-center px-4 py-3 rounded-xl bg-brand-forest text-white font-bold text-sm">
+          Pesan Pijat Sekarang
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="beranda" class="relative overflow-hidden pt-10 pb-16 sm:pt-16 sm:pb-24">
+    <!-- Aksentuasi Latar Lembut -->
+    <div class="pointer-events-none absolute -top-28 right-0 w-96 h-96 rounded-full bg-brand-sage blur-3xl opacity-90"></div>
+    <div class="pointer-events-none absolute bottom-0 -left-24 w-80 h-80 rounded-full bg-amber-100/70 blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Kolom Kiri: Headline & Info Utama -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-forest text-white text-xs sm:text-sm font-bold shadow-sm">
+            <span class="px-2 py-0.5 rounded bg-amber-500 text-slate-950 text-[11px] font-extrabold uppercase">100% Khusus Pria</span>
+            <span>Terapis Pria Berpengalaman • Panggilan &amp; Di Tempat</span>
+          </div>
+
+          <h1 class="font-heading text-3xl sm:text-5xl lg:text-[50px] font-extrabold text-brand-forest leading-[1.15] tracking-tight">
+            Pijat Capek &amp; Urat Khusus Pria,
+            <span class="text-brand-wood">Mulai Rp 50.000 / 90 Menit</span>
+          </h1>
+
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Ditangani langsung oleh Bapak terapis berpengalaman. Tanpa alat spa mewah atau mesin yang rumit—cukup <strong>perlengkapan sederhana dan bersih</strong> dengan minyak urut hangat pilihan, karena kekuatan utama kami ada pada <strong>pijatan tangan asli yang pas di titik pegal</strong> dan terasa benar-benar enak di badan.
+          </p>
+
+          <!-- Tombol Aksi Cepat -->
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+            <a href="#pemesanan" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand-forest hover:bg-brand-forestDark text-white font-bold text-sm sm:text-base shadow-lg shadow-brand-forest/20 transition-all">
+              <span>Booking Jadwal Pijat</span>
+              <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+            <a href="#paket" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-brand-sage text-brand-forest border border-brand-forest/20 font-bold text-sm sm:text-base transition-all">
+              <span>Lihat Paket &amp; Tarif</span>
+            </a>
+          </div>
+
+          <!-- 4 Kartu Ringkasan Info -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3">
+            <div class="p-3.5 rounded-2xl bg-white border border-brand-forest/15 shadow-sm">
+              <p class="text-[11px] font-semibold text-slate-500 uppercase">Durasi Penuh</p>
+              <p class="font-heading text-base sm:text-lg font-extrabold text-brand-forest mt-0.5">90 Menit</p>
+              <p class="text-[11px] text-slate-500">1,5 jam tidak dikurangi</p>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-white border border-brand-forest/15 shadow-sm">
+              <p class="text-[11px] font-semibold text-slate-500 uppercase">Tarif Merakyat</p>
+              <p class="font-heading text-base sm:text-lg font-extrabold text-brand-wood mt-0.5">Mulai Rp 50rb</p>
+              <p class="text-[11px] text-slate-500">Jujur &amp; terjangkau</p>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-white border border-brand-forest/15 shadow-sm">
+              <p class="text-[11px] font-semibold text-slate-500 uppercase">Pelanggan</p>
+              <p class="font-heading text-base sm:text-lg font-extrabold text-brand-forest mt-0.5">Khusus Pria</p>
+              <p class="text-[11px] text-slate-500">Nyaman &amp; jaga privasi</p>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-white border border-brand-forest/15 shadow-sm">
+              <p class="text-[11px] font-semibold text-slate-500 uppercase">Lokasi Layanan</p>
+              <p class="font-heading text-base sm:text-lg font-extrabold text-brand-slate mt-0.5">Fleksibel</p>
+              <p class="text-[11px] text-slate-500">Panggilan / ke tempat</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: Kartu Filosofi & Kejujuran Layanan -->
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl bg-brand-forest text-white p-6 sm:p-8 shadow-2xl shadow-brand-forest/20 border border-brand-forestDark relative overflow-hidden">
+            <div class="pointer-events-none absolute -right-12 -top-12 w-44 h-44 rounded-full bg-amber-500/15 blur-2xl"></div>
+
+            <div class="flex items-center justify-between border-b border-white/15 pb-4 mb-5">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Prinsip Zahirah Pijat</span>
+                <h2 class="font-heading text-xl sm:text-2xl font-extrabold mt-0.5">Sederhana Alatnya, Terasa Enak Pijatannya</h2>
+              </div>
+              <div class="w-11 h-11 rounded-2xl bg-white/10 text-amber-400 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="space-y-4 text-sm">
+              <div class="p-4 rounded-2xl bg-white/10 border border-white/10">
+                <p class="font-bold text-amber-300 text-xs uppercase tracking-wider mb-1">Apa Adanya &amp; Tidak Berlebihan</p>
+                <p class="text-emerald-50/90 text-xs sm:text-sm leading-relaxed">
+                  Kami tidak memakai ruangan spa mewah atau alat pijat elektrik. Terapis hanya membawa perlengkapan sederhana: minyak urut hangat berkualitas, balsem gosok, serta koin/alat kerik bersih.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white/10 border border-white/10">
+                <p class="font-bold text-emerald-300 text-xs uppercase tracking-wider mb-1">Kenapa Banyak yang Cocok?</p>
+                <p class="text-emerald-50/90 text-xs sm:text-sm leading-relaxed">
+                  Karena tarif tidak dibebani biaya sewa tempat mewah, harga tetap terjangkau mulai <strong>Rp 50.000 per 90 menit</strong>, sementara pijatan tangan Bapak langsung mengurai otot kaku di punggung, bahu, pinggang, dan kaki.
+                </p>
+              </div>
+
+              <div class="pt-2 flex items-center justify-between text-xs border-t border-white/15">
+                <span class="text-emerald-100/80">Tekanan Pijatan:</span>
+                <span class="font-bold text-amber-300">Bisa Request (Sedang / Mantap Kuat)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. KEUNGGULAN & PROFIL TERAPIS ==================== -->
+  <section id="tentang" class="py-16 sm:py-24 bg-white border-y border-brand-forest/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Pengantar Terapis -->
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <span class="text-brand-wood font-bold text-xs sm:text-sm uppercase tracking-wider">Tentang Terapis &amp; Keunggulan</span>
+        <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-brand-forest mt-1.5 tracking-tight">
+          Ditangani Langsung oleh Bapak Terapis Pria Berpengalaman
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+          <strong>Zahirah Pijat</strong> dikelola secara kekeluargaan dan ditangani langsung oleh Bapak yang sudah bertahun-tahun melayani pijat capek, urat ketarik, dan pegal linu khusus untuk sesama pria—mulai dari pekerja lapangan, pengemudi ojek online, karyawan kantor, hingga mahasiswa.
+        </p>
+      </div>
+
+      <!-- 4 Kartu Keunggulan Utama -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Keunggulan 1 -->
+        <div class="rounded-3xl bg-brand-ivory p-6 sm:p-7 border border-brand-forest/15 shadow-sm">
+          <div class="w-12 h-12 rounded-2xl bg-brand-forest text-amber-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-lg font-extrabold text-brand-slate">Khusus Pelanggan Pria</h3>
+          <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+            Karena terapisnya adalah Bapak (pria), layanan 100% dikhususkan bagi pelanggan pria agar sama-sama nyaman, santai, dan terjaga privasinya.
+          </p>
+        </div>
+
+        <!-- Keunggulan 2 -->
+        <div class="rounded-3xl bg-brand-ivory p-6 sm:p-7 border border-brand-forest/15 shadow-sm">
+          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-brand-wood flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-lg font-extrabold text-brand-slate">Tarif Mulai Rp 50rb / 90 Menit</h3>
+          <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+            Harga sangat bersahabat di kantong untuk durasi 1,5 jam penuh. Tidak ada biaya tambahan tersembunyi di luar kesepakatan awal.
+          </p>
+        </div>
+
+        <!-- Keunggulan 3 -->
+        <div class="rounded-3xl bg-brand-ivory p-6 sm:p-7 border border-brand-forest/15 shadow-sm">
+          <div class="w-12 h-12 rounded-2xl bg-brand-sage text-brand-forest flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-lg font-extrabold text-brand-slate">Perlengkapan Sederhana &amp; Bersih</h3>
+          <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+            Hanya menggunakan minyak urut hangat pilihan, balsem gosok, dan handuk kecil bersih—praktis, higienis, dan tidak ribet.
+          </p>
+        </div>
+
+        <!-- Keunggulan 4 -->
+        <div class="rounded-3xl bg-brand-ivory p-6 sm:p-7 border border-brand-forest/15 shadow-sm">
+          <div class="w-12 h-12 rounded-2xl bg-brand-forest text-white flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-lg font-extrabold text-brand-slate">Pijatan Tangan Asli Terbukti Enak</h3>
+          <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+            Tenaga tangan yang pas dan paham alur urat membuat badan langsung terasa enteng, tidur lebih nyenyak, dan banyak pelanggan yang rutin memesan ulang.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. DAFTAR PAKET & TARIF + FILTER ==================== -->
+  <section id="paket" class="py-16 sm:py-24 bg-brand-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-brand-wood font-bold text-xs sm:text-sm uppercase tracking-wider">Daftar Paket &amp; Tarif</span>
+        <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-brand-forest mt-1.5 tracking-tight">
+          Pilihan Paket Pijat Terjangkau untuk Pria
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-3">
+          Filter kategori paket di bawah ini, lalu klik <strong>Pilih Paket Ini</strong> untuk mengisi formulir reservasi secara otomatis.
+        </p>
+      </div>
+
+      <!-- Tab Filter Kategori Interaktif -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 mb-10" role="tablist" aria-label="Filter Paket Pijat">
+        <button type="button" data-filter="semua" class="filter-tab active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-forest text-white shadow-sm transition-all">
+          Semua Paket
+        </button>
+        <button type="button" data-filter="capek" class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 hover:bg-brand-sage border border-brand-forest/15 transition-all">
+          Pijat Capek
+        </button>
+        <button type="button" data-filter="urat" class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 hover:bg-brand-sage border border-brand-forest/15 transition-all">
+          Urat &amp; Otot
+        </button>
+        <button type="button" data-filter="lengkap" class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 hover:bg-brand-sage border border-brand-forest/15 transition-all">
+          Paket Lengkap
+        </button>
+      </div>
+
+      <!-- Grid 4 Kartu Paket -->
+      <div id="packages-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Paket 1 (Terlaris) -->
+        <article data-category="capek" class="package-card relative rounded-3xl bg-white border-2 border-brand-wood p-6 flex flex-col justify-between shadow-lg hover:-translate-y-1 transition-all">
+          <div class="absolute -top-3.5 right-5 px-3 py-1 rounded-full bg-brand-wood text-white text-[11px] font-extrabold uppercase tracking-wider shadow">
+            Paket Terlaris
+          </div>
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-brand-sage text-brand-forest text-[11px] font-bold">Pijat Capek</span>
+              <span class="text-xs font-extrabold text-brand-forest bg-emerald-50 px-2.5 py-1 rounded-lg">90 Menit</span>
+            </div>
+            <h3 class="font-heading text-lg font-extrabold text-brand-slate">Pijat Capek &amp; Pegal Linu</h3>
+            <p class="text-slate-600 text-xs sm:text-sm mt-2 leading-relaxed">
+              Pijat seluruh tubuh dari kaki, punggung, bahu, hingga kepala untuk menghilangkan lelah seharian bekerja atau berkendara jauh.
+            </p>
+          </div>
+          <div class="pt-5 mt-6 border-t border-slate-100">
+            <span class="text-[11px] font-medium text-slate-500 block">Tarif Hemat (90 Menit)</span>
+            <p class="font-heading text-2xl font-extrabold text-brand-wood">Rp 50.000</p>
+            <button type="button" data-package-id="capek-90" class="select-package-btn mt-4 w-full py-3 px-4 rounded-xl bg-brand-forest hover:bg-brand-forestDark text-white text-xs sm:text-sm font-bold transition-colors">
+              Pilih Paket Ini
+            </button>
+          </div>
+        </article>
+
+        <!-- Paket 2 -->
+        <article data-category="capek" class="package-card rounded-3xl bg-white border border-brand-forest/15 p-6 flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-brand-sage text-brand-forest text-[11px] font-bold">Pijat Capek</span>
+              <span class="text-xs font-extrabold text-brand-forest bg-emerald-50 px-2.5 py-1 rounded-lg">90 Menit</span>
+            </div>
+            <h3 class="font-heading text-lg font-extrabold text-brand-slate">Pijat Refleksi Kaki &amp; Punggung</h3>
+            <p class="text-slate-600 text-xs sm:text-sm mt-2 leading-relaxed">
+              Fokus pada penekanan titik saraf telapak kaki, betis kencang, serta urut punggung dan pinggang yang pegal akibat duduk atau berdiri lama.
+            </p>
+          </div>
+          <div class="pt-5 mt-6 border-t border-slate-100">
+            <span class="text-[11px] font-medium text-slate-500 block">Tarif Hemat (90 Menit)</span>
+            <p class="font-heading text-2xl font-extrabold text-brand-forest">Rp 50.000</p>
+            <button type="button" data-package-id="refleksi-90" class="select-package-btn mt-4 w-full py-3 px-4 rounded-xl bg-brand-forest hover:bg-brand-forestDark text-white text-xs sm:text-sm font-bold transition-colors">
+              Pilih Paket Ini
+            </button>
+          </div>
+        </article>
+
+        <!-- Paket 3 -->
+        <article data-category="urat" class="package-card rounded-3xl bg-white border border-brand-forest/15 p-6 flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-brand-wood text-[11px] font-bold">Urat &amp; Otot</span>
+              <span class="text-xs font-extrabold text-brand-forest bg-emerald-50 px-2.5 py-1 rounded-lg">90 Menit</span>
+            </div>
+            <h3 class="font-heading text-lg font-extrabold text-brand-slate">Pijat Urat &amp; Otot Kaku / Salah Bantal</h3>
+            <p class="text-slate-600 text-xs sm:text-sm mt-2 leading-relaxed">
+              Penanganan khusus untuk leher kaku (salah bantal), belikat ketarik, bahu berat, atau otot tegang setelah angkat beban dan olahraga.
+            </p>
+          </div>
+          <div class="pt-5 mt-6 border-t border-slate-100">
+            <span class="text-[11px] font-medium text-slate-500 block">Tarif (90 Menit)</span>
+            <p class="font-heading text-2xl font-extrabold text-brand-forest">Rp 60.000</p>
+            <button type="button" data-package-id="urat-90" class="select-package-btn mt-4 w-full py-3 px-4 rounded-xl bg-brand-forest hover:bg-brand-forestDark text-white text-xs sm:text-sm font-bold transition-colors">
+              Pilih Paket Ini
+            </button>
+          </div>
+        </article>
+
+        <!-- Paket 4 -->
+        <article data-category="lengkap" class="package-card rounded-3xl bg-white border border-brand-forest/15 p-6 flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-slate-800 text-white text-[11px] font-bold">Paket Lengkap</span>
+              <span class="text-xs font-extrabold text-brand-wood bg-amber-50 px-2.5 py-1 rounded-lg">120 Menit</span>
+            </div>
+            <h3 class="font-heading text-lg font-extrabold text-brand-slate">Pijat Full Body + Kerokan Masuk Angin</h3>
+            <p class="text-slate-600 text-xs sm:text-sm mt-2 leading-relaxed">
+              Sesi 2 jam penuh pijat menyeluruh dari ujung kaki hingga kepala ditambah kerokan punggung dengan minyak hangat untuk mengusir masuk angin.
+            </p>
+          </div>
+          <div class="pt-5 mt-6 border-t border-slate-100">
+            <span class="text-[11px] font-medium text-slate-500 block">Tarif Komplit (120 Menit)</span>
+            <p class="font-heading text-2xl font-extrabold text-brand-forest">Rp 70.000</p>
+            <button type="button" data-package-id="lengkap-120" class="select-package-btn mt-4 w-full py-3 px-4 rounded-xl bg-brand-forest hover:bg-brand-forestDark text-white text-xs sm:text-sm font-bold transition-colors">
+              Pilih Paket Ini
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. TESTIMONI PELANGGAN PRIA ==================== -->
+  <section id="testimoni" class="py-16 sm:py-24 bg-white border-y border-brand-forest/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-brand-wood font-bold text-xs sm:text-sm uppercase tracking-wider">Kata Pelanggan</span>
+        <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-brand-forest mt-1.5 tracking-tight">
+          Pengalaman Nyata Para Pelanggan Pria
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-3">
+          Banyak pelanggan yang awalnya mencoba karena harganya terjangkau, lalu kembali berlangganan karena merasakan sendiri enaknya pijatan Bapak.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Testimoni 1: Ojol / Pekerja Lapangan -->
+        <div class="rounded-3xl bg-brand-ivory p-6 sm:p-7 border border-brand-forest/15 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-500 text-sm font-bold mb-3" aria-label="Rating 5 dari 5">
+              <span>★★★★★</span>
+              <span class="text-xs text-slate-500 font-semibold ml-1">Pelanggan Rutin</span>
+            </div>
+            <p class="text-slate-700 text-sm leading-relaxed">
+              "Seharian narik di jalan bikin pinggang sama betis kaku semua. Alatnya memang sederhana cuma minyak urut hangat biasa, tapi begitu Bapak mulai pijat, titik pegalnya langsung ketemu. Enak banget, pulang-pulang tidur pulas dan tarif 50 ribu buat 90 menit sangat membantu."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-4 border-t border-brand-forest/10">
+            <div class="w-10 h-10 rounded-full bg-brand-forest text-white font-bold text-sm flex items-center justify-center">RH</div>
+            <div>
+              <p class="font-bold text-brand-slate text-sm">Mas Ridwan Hidayat</p>
+              <p class="text-xs text-slate-500">Pengemudi Ojek Online</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimoni 2: Karyawan Kantor -->
+        <div class="rounded-3xl bg-brand-ivory p-6 sm:p-7 border border-brand-forest/15 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-500 text-sm font-bold mb-3" aria-label="Rating 5 dari 5">
+              <span>★★★★★</span>
+              <span class="text-xs text-slate-500 font-semibold ml-1">Cocok &amp; Nyaman</span>
+            </div>
+            <p class="text-slate-700 text-sm leading-relaxed">
+              "Lebih nyaman karena khusus pria dan yang mijat Bapak sendiri, jadi nggak canggung. Kemarin leher salah bantal dan bahu tegang karena kelamaan depan laptop, setelah ambil paket 90 menit langsung lemas lagi ototnya. Tekanannya pas dan bisa diminta agak kuat."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-4 border-t border-brand-forest/10">
+            <div class="w-10 h-10 rounded-full bg-brand-wood text-white font-bold text-sm flex items-center justify-center">AP</div>
+            <div>
+              <p class="font-bold text-brand-slate text-sm">Pak Agung Pratama</p>
+              <p class="text-xs text-slate-500">Karyawan Swasta</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimoni 3: Mahasiswa -->
+        <div class="rounded-3xl bg-brand-ivory p-6 sm:p-7 border border-brand-forest/15 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-500 text-sm font-bold mb-3" aria-label="Rating 5 dari 5">
+              <span>★★★★★</span>
+              <span class="text-xs text-slate-500 font-semibold ml-1">Ramah Kantong</span>
+            </div>
+            <p class="text-slate-700 text-sm leading-relaxed">
+              "Buat anak kos, tarif Rp 50.000 untuk satu setengah jam penuh itu juara banget. Bapaknya ramah, datang tepat waktu ke kosan, dan pijatannya beneran kerasa sampai ke urat yang pegal habis futsal. Sudah tiga kali pesan di Zahirah Pijat."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-4 border-t border-brand-forest/10">
+            <div class="w-10 h-10 rounded-full bg-slate-800 text-white font-bold text-sm flex items-center justify-center">DF</div>
+            <div>
+              <p class="font-bold text-brand-slate text-sm">Dimas Febriansyah</p>
+              <p class="text-xs text-slate-500">Mahasiswa</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. FORMULIR RESERVASI ONLINE INTERAKTIF ==================== -->
+  <section id="pemesanan" class="py-16 sm:py-24 bg-brand-sage/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-block px-3 py-1 rounded-full bg-brand-wood text-white text-xs font-extrabold uppercase tracking-wider mb-2">
+          Reservasi Khusus Pria
+        </span>
+        <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-brand-forest tracking-tight">
+          Formulir Pemesanan Pijat Online
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2.5">
+          Pilih paket, metode layanan, dan jadwal yang diinginkan. Ringkasan biaya di sebelah kanan otomatis terhitung sebelum dikirim ke WhatsApp.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Kolom Form Kiri -->
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-9 border border-brand-forest/15 shadow-sm">
+          <!-- Peringatan Validasi (Pengganti alert) -->
+          <div id="booking-error" class="hidden mb-5 p-4 rounded-2xl bg-red-50 border border-red-200 text-red-700 text-xs sm:text-sm font-medium">
+            Mohon lengkapi Nama Lengkap, Nomor WhatsApp, Alamat/Patokan Lokasi, serta Tanggal &amp; Jam Pijat terlebih dahulu.
+          </div>
+
+          <form id="booking-form" class="space-y-4" novalidate>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="client-name" class="block text-xs sm:text-sm font-bold text-brand-slate mb-1.5">Nama Lengkap (Pria) *</label>
+                <input type="text" id="client-name" placeholder="Contoh: Mas Hendra" class="w-full px-4 py-3 rounded-xl bg-brand-ivory border border-slate-300 focus:border-brand-forest focus:bg-white focus:outline-none text-sm transition-colors" required />
+              </div>
+
+              <div>
+                <label for="client-wa" class="block text-xs sm:text-sm font-bold text-brand-slate mb-1.5">Nomor WhatsApp *</label>
+                <input type="tel" id="client-wa" placeholder="Contoh: 081234567890" class="w-full px-4 py-3 rounded-xl bg-brand-ivory border border-slate-300 focus:border-brand-forest focus:bg-white focus:outline-none text-sm transition-colors" required />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="package-select" class="block text-xs sm:text-sm font-bold text-brand-slate mb-1.5">Pilihan Paket Layanan *</label>
+                <select id="package-select" class="w-full px-4 py-3 rounded-xl bg-brand-ivory border border-slate-300 focus:border-brand-forest focus:bg-white focus:outline-none text-sm transition-colors">
+                  <option value="capek-90">Pijat Capek &amp; Pegal Linu (90 Menit) — Rp 50.000</option>
+                  <option value="refleksi-90">Pijat Refleksi Kaki &amp; Punggung (90 Menit) — Rp 50.000</option>
+                  <option value="urat-90">Pijat Urat &amp; Otot Kaku / Salah Bantal (90 Menit) — Rp 60.000</option>
+                  <option value="lengkap-120">Pijat Full Body + Kerokan Masuk Angin (120 Menit) — Rp 70.000</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="service-method" class="block text-xs sm:text-sm font-bold text-brand-slate mb-1.5">Metode Layanan *</label>
+                <select id="service-method" class="w-full px-4 py-3 rounded-xl bg-brand-ivory border border-slate-300 focus:border-brand-forest focus:bg-white focus:outline-none text-sm transition-colors">
+                  <option value="Pijat Panggilan ke Rumah/Kos">Pijat Panggilan ke Rumah/Kos</option>
+                  <option value="Datang ke Tempat Terapis">Datang ke Tempat Terapis</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="client-address" class="block text-xs sm:text-sm font-bold text-brand-slate mb-1.5">Alamat / Patokan Lokasi *</label>
+              <input type="text" id="client-address" placeholder="Contoh: Jl. Merpati No. 8 (Dekat Masjid Al-Ikhlas) / Tulis 'Minta Shareloc' jika datang ke tempat" class="w-full px-4 py-3 rounded-xl bg-brand-ivory border border-slate-300 focus:border-brand-forest focus:bg-white focus:outline-none text-sm transition-colors" required />
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div>
+                <label for="booking-date" class="block text-xs sm:text-sm font-bold text-brand-slate mb-1.5">Tanggal Pijat *</label>
+                <input type="date" id="booking-date" class="w-full px-4 py-3 rounded-xl bg-brand-ivory border border-slate-300 focus:border-brand-forest focus:bg-white focus:outline-none text-sm transition-colors" required />
+              </div>
+
+              <div>
+                <label for="booking-time" class="block text-xs sm:text-sm font-bold text-brand-slate mb-1.5">Jam Pijat *</label>
+                <input type="time" id="booking-time" value="19:30" class="w-full px-4 py-3 rounded-xl bg-brand-ivory border border-slate-300 focus:border-brand-forest focus:bg-white focus:outline-none text-sm transition-colors" required />
+              </div>
+
+              <div>
+                <label for="pressure-select" class="block text-xs sm:text-sm font-bold text-brand-slate mb-1.5">Tekanan Pijat</label>
+                <select id="pressure-select" class="w-full px-4 py-3 rounded-xl bg-brand-ivory border border-slate-300 focus:border-brand-forest focus:bg-white focus:outline-none text-sm transition-colors">
+                  <option value="Sedang (Nyaman)">Sedang (Nyaman)</option>
+                  <option value="Mantap & Kuat">Mantap &amp; Kuat</option>
+                  <option value="Fokus Bagian Pegal Tertentu">Fokus Bagian Pegal Tertentu</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="client-notes" class="block text-xs sm:text-sm font-bold text-brand-slate mb-1.5">Catatan Keluhan (Opsional)</label>
+              <textarea id="client-notes" rows="3" placeholder="Contoh: Pegal di punggung kanan dan betis, atau minta fokus bagian leher dan bahu." class="w-full px-4 py-3 rounded-xl bg-brand-ivory border border-slate-300 focus:border-brand-forest focus:bg-white focus:outline-none text-sm transition-colors"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 px-6 rounded-xl bg-brand-forest hover:bg-brand-forestDark text-white font-bold text-sm sm:text-base shadow-lg shadow-brand-forest/20 transition-all">
+              Buat Pesanan &amp; Tampilkan Format WhatsApp
+            </button>
+          </form>
+        </div>
+
+        <!-- Kolom Box Ringkasan Biaya Otomatis Kanan -->
+        <div class="lg:col-span-5 lg:sticky lg:top-24">
+          <div class="rounded-3xl bg-brand-forest text-white p-6 sm:p-8 shadow-xl border border-brand-forestDark">
+            <div class="flex items-center justify-between border-b border-white/15 pb-4 mb-5">
+              <div>
+                <span class="text-xs uppercase tracking-wider text-amber-400 font-bold">Ringkasan Biaya</span>
+                <h3 class="font-heading text-xl font-extrabold mt-0.5">Estimasi Tarif Pijat</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-brand-wood text-white text-[11px] font-extrabold uppercase">Khusus Pria</span>
+            </div>
+
+            <dl class="space-y-3.5 text-sm">
+              <div class="flex items-start justify-between gap-4">
+                <dt class="text-emerald-100/75">Paket Dipilih</dt>
+                <dd id="summary-package" class="font-bold text-right text-white">Pijat Capek &amp; Pegal Linu</dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-emerald-100/75">Durasi Sesi</dt>
+                <dd id="summary-duration" class="font-bold text-amber-300">90 Menit (1,5 Jam)</dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-emerald-100/75">Metode Layanan</dt>
+                <dd id="summary-method" class="font-semibold text-right text-white">Pijat Panggilan ke Rumah/Kos</dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-emerald-100/75">Tekanan Pijat</dt>
+                <dd id="summary-pressure" class="font-semibold text-right text-white">Sedang (Nyaman)</dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-emerald-100/75">Terapis</dt>
+                <dd class="font-semibold text-emerald-300">Bapak (Terapis Pria)</dd>
+              </div>
+            </dl>
+
+            <div class="mt-6 pt-5 border-t border-white/15">
+              <div class="flex items-baseline justify-between">
+                <span class="text-sm text-emerald-100/85">Tarif Paket Pijat</span>
+                <span id="summary-price" class="font-heading text-3xl font-extrabold text-amber-400">Rp 50.000</span>
+              </div>
+
+              <div class="mt-4 p-3.5 rounded-2xl bg-white/10 border border-white/10 text-xs text-emerald-50/90 leading-relaxed">
+                <strong>Catatan Transparan:</strong> Tarif di atas adalah biaya jasa pijat penuh sesuai durasi. Untuk panggilan jarak jauh, ongkos bensin/transport akan dikonfirmasi dulu lewat WhatsApp sebelum Bapak berangkat.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. FAQ AKORDEON INTERAKTIF ==================== -->
+  <section id="faq" class="py-16 sm:py-24 bg-white border-t border-brand-forest/10">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-brand-wood font-bold text-xs sm:text-sm uppercase tracking-wider">Pertanyaan Umum</span>
+        <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-brand-forest mt-1.5 tracking-tight">
+          Hal yang Sering Ditanyakan Pelanggan
+        </h2>
+      </div>
+
+      <div class="space-y-3.5" id="faq-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item rounded-2xl border border-brand-forest/15 bg-brand-ivory overflow-hidden">
+          <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-left font-bold text-brand-slate text-sm sm:text-base hover:bg-brand-sage/60 transition-colors">
+            <span>Apakah layanan ini benar-benar khusus untuk pria saja?</span>
+            <span class="faq-icon text-brand-forest text-xl font-extrabold">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 pt-3 text-sm text-slate-600 leading-relaxed border-t border-brand-forest/10">
+            Betul. Karena yang memijat langsung adalah Bapak (terapis pria), maka <strong>Zahirah Pijat</strong> mengkhususkan layanan 100% untuk pelanggan pria saja agar kedua belah pihak merasa nyaman, santai, dan terjaga privasinya.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item rounded-2xl border border-brand-forest/15 bg-brand-ivory overflow-hidden">
+          <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-left font-bold text-brand-slate text-sm sm:text-base hover:bg-brand-sage/60 transition-colors">
+            <span>Perlengkapan apa yang dibawa terapis dan apa yang perlu disiapkan di rumah?</span>
+            <span class="faq-icon text-brand-forest text-xl font-extrabold">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 pt-3 text-sm text-slate-600 leading-relaxed border-t border-brand-forest/10">
+            Terapis membawa perlengkapan sederhana namun bersih berupa minyak urut hangat pilihan, balsem gosok, handuk kecil, dan alat kerik bersih. Dari rumah/kos pelanggan cukup menyiapkan tempat berbaring yang nyaman seperti kasur, matras, atau tikar bersih serta kain sarung/handuk pribadi.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item rounded-2xl border border-brand-forest/15 bg-brand-ivory overflow-hidden">
+          <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-left font-bold text-brand-slate text-sm sm:text-base hover:bg-brand-sage/60 transition-colors">
+            <span>Apakah durasi 90 menit dihitung penuh saat memijat?</span>
+            <span class="faq-icon text-brand-forest text-xl font-extrabold">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 pt-3 text-sm text-slate-600 leading-relaxed border-t border-brand-forest/10">
+            Ya, waktu 90 menit (1,5 jam) maupun 120 menit (2 jam) dihitung murni sejak pijatan dimulai sampai selesai, tidak dipotong waktu perjalanan atau persiapan awal.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item rounded-2xl border border-brand-forest/15 bg-brand-ivory overflow-hidden">
+          <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-left font-bold text-brand-slate text-sm sm:text-base hover:bg-brand-sage/60 transition-colors">
+            <span>Di mana saja area panggilan dan bagaimana cara pembayarannya?</span>
+            <span class="faq-icon text-brand-forest text-xl font-extrabold">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-5 pt-3 text-sm text-slate-600 leading-relaxed border-t border-brand-forest/10">
+            Kami melayani panggilan ke rumah, kos pria, kontrakan, maupun hotel di area dalam kota dan sekitarnya (jika jarak jauh akan dikonfirmasi ongkos bensinnya terlebih dahulu sebelum berangkat). Pembayaran dilakukan setelah sesi pijat selesai secara tunai langsung kepada Bapak atau melalui transfer.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. FOOTER INFORMATIF ==================== -->
+  <footer class="bg-brand-forestDark text-emerald-100/80 pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+        <!-- Brand -->
+        <div class="lg:col-span-2 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <span class="font-heading text-xl font-extrabold text-white">Zahirah Pijat</span>
+            <span class="px-2.5 py-0.5 rounded bg-brand-wood text-white text-[11px] font-extrabold uppercase">Khusus Pria</span>
+          </div>
+          <p class="text-sm text-emerald-100/75 max-w-md leading-relaxed">
+            Layanan pijat tradisional capek, urat, dan refleksi khusus pelanggan pria. Ditangani langsung oleh Bapak terapis berpengalaman dengan tarif merakyat mulai Rp 50.000 per 90 menit.
+          </p>
+        </div>
+
+        <!-- Jam Operasional -->
+        <div>
+          <h4 class="text-white font-bold text-xs uppercase tracking-wider mb-3">Jam Operasional</h4>
+          <ul class="space-y-2 text-sm">
+            <li>Setiap Hari: 08.00 – 21.30 WIB</li>
+            <li>Panggilan Malam: Sesuai Janji</li>
+            <li class="text-amber-400 font-semibold">100% Khusus Pelanggan Pria</li>
+          </ul>
+        </div>
+
+        <!-- Kontak Reservasi -->
+        <div>
+          <h4 class="text-white font-bold text-xs uppercase tracking-wider mb-3">Kontak Reservasi</h4>
+          <ul class="space-y-2 text-sm">
+            <li>WhatsApp: +62 812-3456-7890</li>
+            <li>Layanan: Panggilan &amp; Di Tempat</li>
+            <li>Tarif Mulai: Rp 50.000 / 90 Menit</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-emerald-100/60">
+        <p>&copy; <span id="footer-year"></span> Zahirah Pijat — Khusus Pria. Seluruh Hak Cipta Dilindungi.</p>
+        <p>Nomor WhatsApp di atas adalah contoh dan dapat disesuaikan dengan nomor aktif Bapak/Admin.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL KONFIRMASI RESERVASI ==================== -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-brand-forest/15 relative">
+      <button type="button" id="close-modal-btn" aria-label="Tutup Modal" class="absolute top-5 right-5 p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-11 h-11 rounded-2xl bg-brand-sage text-brand-forest flex items-center justify-center shrink-0">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+        </div>
+        <div>
+          <span id="booking-code-label" class="inline-block px-2.5 py-0.5 rounded-full bg-amber-100 text-brand-wood text-xs font-extrabold">Kode: ZP-0000</span>
+          <h3 id="modal-title" class="font-heading text-xl font-extrabold text-brand-forest">Format Pesan Booking Siap</h3>
+        </div>
+      </div>
+
+      <p class="text-slate-600 text-xs sm:text-sm mb-3.5">
+        Salin pesan reservasi di bawah ini atau klik tombol simulasi WhatsApp untuk mengirimkan jadwal pijat ke <strong>Zahirah Pijat (Khusus Pria)</strong>:
+      </p>
+
+      <pre id="wa-message-box" class="whitespace-pre-wrap font-sans text-xs sm:text-sm bg-brand-ivory p-4 rounded-2xl border border-brand-forest/15 text-brand-slate leading-relaxed max-h-60 overflow-y-auto"></pre>
+
+      <!-- Notifikasi Berhasil Disalin / Simulasi -->
+      <div id="modal-feedback" class="hidden mt-3 px-4 py-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold text-center">
+        ✓ Pesan booking berhasil disalin!
+      </div>
+
+      <div class="mt-5 flex flex-col sm:flex-row gap-3">
+        <button type="button" id="copy-msg-btn" class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-brand-forest hover:bg-brand-forestDark text-white font-bold text-xs sm:text-sm transition-colors">
+          <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+          <span>Salin Pesan Booking</span>
+        </button>
+        <button type="button" id="simulate-wa-btn" class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-colors">
+          <span>Buka WhatsApp (Simulasi)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT INTERAKTIF ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Data Paket Pijat & Tarif
+      const PACKAGES = {
+        'capek-90': {
+          name: 'Pijat Capek & Pegal Linu',
+          duration: '90 Menit (1,5 Jam)',
+          price: 'Rp 50.000',
+        },
+        'refleksi-90': {
+          name: 'Pijat Refleksi Kaki & Punggung',
+          duration: '90 Menit (1,5 Jam)',
+          price: 'Rp 50.000',
+        },
+        'urat-90': {
+          name: 'Pijat Urat & Otot Kaku / Salah Bantal',
+          duration: '90 Menit (1,5 Jam)',
+          price: 'Rp 60.000',
+        },
+        'lengkap-120': {
+          name: 'Pijat Full Body + Kerokan Masuk Angin',
+          duration: '120 Menit (2 Jam)',
+          price: 'Rp 70.000',
+        },
+      };
+
+      // Set tahun otomatis di footer & tanggal default hari ini
+      const footerYearEl = document.getElementById('footer-year');
+      if (footerYearEl) footerYearEl.textContent = new Date().getFullYear();
+
+      const bookingDateInput = document.getElementById('booking-date');
+      if (bookingDateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        bookingDateInput.value = today;
+        bookingDateInput.min = today;
+      }
+
+      // 1. Toggle Menu Mobile
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden', !isHidden);
+          iconOpen.classList.toggle('hidden', isHidden);
+          iconClose.classList.toggle('hidden', !isHidden);
+        });
+      }
+
+      document.querySelectorAll('.mobile-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        });
+      });
+
+      // 2. Filter Kategori Paket Pijat
+      const filterTabs = document.querySelectorAll('.filter-tab');
+      const packageCards = document.querySelectorAll('.package-card');
+
+      filterTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const selectedFilter = tab.getAttribute('data-filter');
+
+          filterTabs.forEach((t) => {
+            t.classList.remove('bg-brand-forest', 'text-white', 'shadow-sm');
+            t.classList.add('bg-white', 'text-slate-700', 'border', 'border-brand-forest/15');
+          });
+          tab.classList.remove('bg-white', 'text-slate-700', 'border', 'border-brand-forest/15');
+          tab.classList.add('bg-brand-forest', 'text-white', 'shadow-sm');
+
+          packageCards.forEach((card) => {
+            const cardCategory = card.getAttribute('data-category');
+            if (selectedFilter === 'semua' || cardCategory === selectedFilter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 3. Sinkronisasi Pilihan Paket dengan Ringkasan Biaya
+      const packageSelect = document.getElementById('package-select');
+      const serviceMethodSelect = document.getElementById('service-method');
+      const pressureSelect = document.getElementById('pressure-select');
+
+      const summaryPackage = document.getElementById('summary-package');
+      const summaryDuration = document.getElementById('summary-duration');
+      const summaryMethod = document.getElementById('summary-method');
+      const summaryPressure = document.getElementById('summary-pressure');
+      const summaryPrice = document.getElementById('summary-price');
+
+      function updateSummaryCard() {
+        const selectedPkg = PACKAGES[packageSelect.value] || PACKAGES['capek-90'];
+        summaryPackage.textContent = selectedPkg.name;
+        summaryDuration.textContent = selectedPkg.duration;
+        summaryPrice.textContent = selectedPkg.price;
+        summaryMethod.textContent = serviceMethodSelect.value;
+        summaryPressure.textContent = pressureSelect.value;
+      }
+
+      [packageSelect, serviceMethodSelect, pressureSelect].forEach((el) => {
+        if (el) el.addEventListener('change', updateSummaryCard);
+      });
+
+      // Tombol "Pilih Paket Ini" pada kartu paket -> isi dropdown & gulir ke formulir
+      const selectPackageBtns = document.querySelectorAll('.select-package-btn');
+      const pemesananSection = document.getElementById('pemesanan');
+
+      selectPackageBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pkgId = btn.getAttribute('data-package-id');
+          if (packageSelect && PACKAGES[pkgId]) {
+            packageSelect.value = pkgId;
+            updateSummaryCard();
+          }
+          if (pemesananSection) {
+            pemesananSection.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      updateSummaryCard();
+
+      // 4. Submit Formulir & Modal Konfirmasi
+      const bookingForm = document.getElementById('booking-form');
+      const bookingError = document.getElementById('booking-error');
+      const bookingModal = document.getElementById('booking-modal');
+      const closeModalBtn = document.getElementById('close-modal-btn');
+      const bookingCodeLabel = document.getElementById('booking-code-label');
+      const waMessageBox = document.getElementById('wa-message-box');
+      const copyMsgBtn = document.getElementById('copy-msg-btn');
+      const simulateWaBtn = document.getElementById('simulate-wa-btn');
+      const modalFeedback = document.getElementById('modal-feedback');
+
+      function closeModal() {
+        bookingModal.classList.add('hidden');
+        bookingModal.classList.remove('flex');
+        modalFeedback.classList.add('hidden');
+      }
+
+      if (closeModalBtn) closeModalBtn.addEventListener('click', closeModal);
+      if (bookingModal) {
+        bookingModal.addEventListener('click', (e) => {
+          if (e.target === bookingModal) closeModal();
+        });
+      }
+
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('client-name').value.trim();
+          const wa = document.getElementById('client-wa').value.trim();
+          const address = document.getElementById('client-address').value.trim();
+          const dateVal = bookingDateInput.value;
+          const timeVal = document.getElementById('booking-time').value;
+          const notes = document.getElementById('client-notes').value.trim();
+
+          if (!name || !wa || !address || !dateVal || !timeVal) {
+            bookingError.classList.remove('hidden');
+            bookingError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            return;
+          }
+
+          bookingError.classList.add('hidden');
+
+          const selectedPkg = PACKAGES[packageSelect.value] || PACKAGES['capek-90'];
+          const randomCode = Math.floor(1000 + Math.random() * 9000);
+          const bookingCode = `ZP-${randomCode}`;
+          bookingCodeLabel.textContent = `Kode Booking: ${bookingCode}`;
+
+          const formattedDate = new Date(dateVal + 'T00:00:00').toLocaleDateString('id-ID', {
+            weekday: 'long',
+            day: 'numeric',
+            month: 'long',
+            year: 'numeric',
+          });
+
+          const messageText =
+            `Assalamu'alaikum / Halo Zahirah Pijat (Khusus Pria),\n` +
+            `Saya ingin memesan jadwal pijat dengan rincian:\n\n` +
+            `• Kode Booking: ${bookingCode}\n` +
+            `• Nama Pemesan: ${name}\n` +
+            `• No. WhatsApp: ${wa}\n` +
+            `• Paket Layanan: ${selectedPkg.name}\n` +
+            `• Durasi & Tarif: ${selectedPkg.duration} (${selectedPkg.price})\n` +
+            `• Metode Layanan: ${serviceMethodSelect.value}\n` +
+            `• Lokasi / Alamat: ${address}\n` +
+            `• Jadwal Pijat: ${formattedDate}, Pukul ${timeVal} WIB\n` +
+            `• Tekanan Pijat: ${pressureSelect.value}\n` +
+            `• Catatan Keluhan: ${notes || '-'}\n\n` +
+            `Mohon konfirmasi jadwal Bapak. Terima kasih!`;
+
+          waMessageBox.textContent = messageText;
+          modalFeedback.classList.add('hidden');
+          bookingModal.classList.remove('hidden');
+          bookingModal.classList.add('flex');
+        });
+      }
+
+      if (copyMsgBtn) {
+        copyMsgBtn.addEventListener('click', () => {
+          const textToCopy = waMessageBox.textContent;
+          const tempTextarea = document.createElement('textarea');
+          tempTextarea.value = textToCopy;
+          tempTextarea.style.position = 'fixed';
+          tempTextarea.style.opacity = '0';
+          document.body.appendChild(tempTextarea);
+          tempTextarea.select();
+
+          try {
+            document.execCommand('copy');
+            modalFeedback.textContent = '✓ Pesan booking berhasil disalin ke clipboard!';
+            modalFeedback.classList.remove('hidden');
+          } catch (err) {
+            modalFeedback.textContent = 'Silakan blok dan salin teks pesan di atas secara manual.';
+            modalFeedback.classList.remove('hidden');
+          } finally {
+            document.body.removeChild(tempTextarea);
+          }
+        });
+      }
+
+      if (simulateWaBtn) {
+        simulateWaBtn.addEventListener('click', () => {
+          modalFeedback.textContent = '✓ Simulasi siap: Pesan booking sudah siap ditempel dan dikirim ke WhatsApp Zahirah Pijat (+62 812-3456-7890).';
+          modalFeedback.classList.remove('hidden');
+        });
+      }
+
+      // 5. FAQ Akordeon Interaktif
+      const faqBtns = document.querySelectorAll('.faq-btn');
+      faqBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.faq-item');
+          const content = item.querySelector('.faq-content');
+          const icon = item.querySelector('.faq-icon');
+          const isOpen = !content.classList.contains('hidden');
+
+          document.querySelectorAll('.faq-content').forEach((c) => c.classList.add('hidden'));
+          document.querySelectorAll('.faq-icon').forEach((i) => (i.textContent = '+'));
+
+          if (!isOpen) {
+            content.classList.remove('hidden');
+            icon.textContent = '−';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
